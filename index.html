@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Rock Paper Scissors</h1>
+        <p class="subtitle">Choose your move to play against the computer</p>
+    </header>
+
+    <main class="game-container">
+        <div class="choices" role="group" aria-label="Game choices">
+            <div class="choice-item">
+                <button type="button" class="choice" id="rock" aria-label="Choose Rock">
+                    <img src="./images/rock.png" alt="Rock">
+                </button>
+                <span class="choice-label">Rock</span>
+            </div>
+
+            <div class="choice-item">
+                <button type="button" class="choice" id="paper" aria-label="Choose Paper">
+                    <img src="./images/paper.png" alt="Paper">
+                </button>
+                <span class="choice-label">Paper</span>
+            </div>
+
+            <div class="choice-item">
+                <button type="button" class="choice" id="scissor" aria-label="Choose Scissors">
+                    <img src="./images/scissor.png" alt="Scissors">
+                </button>
+                <span class="choice-label">Scissors</span>
+            </div>
+        </div>
+
+        <div class="score-board" aria-live="polite">
+            <div class="score-card">
+                <p id="user-score" class="score-value">0</p>
+                <p class="score-name">You</p>
+            </div>
+            <div class="score-divider" aria-hidden="true">:</div>
+            <div class="score-card">
+                <p id="comp-score" class="score-value">0</p>
+                <p class="score-name">Computer</p>
+            </div>
+        </div>
+
+        <div class="msg-container" aria-live="polite">
+            <p id="msg">Play your move</p>
+        </div>
+
+        <div class="actions">
+            <button type="button" id="reset-btn" class="reset-btn">Reset Score</button>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
